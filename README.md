@@ -69,8 +69,6 @@ Pictures used on the event cards of [The Continuum Library](https://expressiomor
 | HIST-1710-1.webp | The Visigoths in Rome, painted in 1890 | [Joseph-Noël Sylvestre, Wikimedia Commons, public domain](https://commons.wikimedia.org/wiki/File:Sack_of_Rome_by_the_Visigoths_on_24_August_410_by_JN_Sylvestre_1890.jpg) |
 | HIST-1720-1.webp | Romulus Augustulus gives up his crown, in a 19th-century drawing | [Bernhard Mörlins (B. Moerlins), Wikimedia Commons, public domain](https://commons.wikimedia.org/wiki/File:Romulus_Augustulus_and_Odoacer.jpg) |
 | HIST-1720-2.webp | A gold coin of the last emperor in the West | [ANS, Wikimedia Commons, CC0](https://commons.wikimedia.org/wiki/File:Gold_Solidus_of_Romulus_Augustulus.jpg) |
-| HIST-1740-1.webp | Emperor Justinian, on a mosaic from 547 | [Petar Milošević, Wikimedia Commons, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Mosaic_of_Justinianus_I_-_Basilica_San_Vitale_(Ravenna).jpg) |
-| HIST-1740-2.webp | Saint Sebastian prays for plague victims, painted about 1497 | [Josse Lieferinxe, Wikimedia Commons, public domain](https://commons.wikimedia.org/wiki/File:Plaguet03.jpg) |
 | HIST-1780-1.webp | Emperor Gaozu, in a later painting | [Unknown author, Wikimedia Commons, public domain](https://commons.wikimedia.org/wiki/File:TangGaozu_(cropped)2.jpg) |
 | HIST-1780-2.webp | Clay figures from the Tang period | [Gary Todd from Xinzheng, China, Wikimedia Commons, CC0](https://commons.wikimedia.org/wiki/File:Tang_Pottery_Figures_(47433454272).jpg) |
 | HIST-1810-1.webp | The Prophet's Mosque in Medina today | [Muhammad Mahdi Karim, Wikimedia Commons, FAL / GFDL 1.2](https://commons.wikimedia.org/wiki/File:Masjid_Nabawi_The_Prophet's_Mosque,_Madina.jpg) |
@@ -249,6 +247,7 @@ Pictures used on the event cards of [The Continuum Library](https://expressiomor
 | HIST-3970-3.webp | Emiliano Zapata, who fought for land for poor farmers, 1914 | [Agustín Casasola, Wikimedia Commons, public domain](https://commons.wikimedia.org/wiki/File:Emiliano_Zapata4.jpg) |
 | HIST-3985-1.webp | Puyi, the child emperor | [Bain News Service, publisher, Wikimedia Commons, public domain](https://commons.wikimedia.org/wiki/File:Chinese_child,_Emperor_PU-YI_LCCN2014686335_(cropped).jpg) |
 | HIST-3985-2.webp | Sun Yat-sen, a leader of the revolution | [上海波尔照相馆, Wikimedia Commons, public domain](https://commons.wikimedia.org/wiki/File:孙中山肖像.jpg) |
+| HIST-3985-3.webp | A poster for the new republic | [Unknown author, Wikimedia Commons, public domain](https://commons.wikimedia.org/wiki/File:Chinese_republic_forever.jpg) |
 | HIST-3990-1.webp | The Titanic leaves Southampton, 10 April 1912 | [F. G. O. Stuart, Wikimedia Commons, public domain](https://commons.wikimedia.org/wiki/File:RMS_Titanic_3_(cropped_to_ship).jpg) |
 | HIST-3990-2.webp | The sinking, drawn in 1912 | [Willy Stöwer, Wikimedia Commons, public domain](https://commons.wikimedia.org/wiki/File:Stöwer_Titanic.jpg) |
 | HIST-4000-1.webp | The murder of Franz Ferdinand, in an Italian newspaper, 1914 | [Achille Beltrame, Wikimedia Commons, public domain](https://commons.wikimedia.org/wiki/File:DC-1914-27-d-Sarajevo-cropped.jpg) |
